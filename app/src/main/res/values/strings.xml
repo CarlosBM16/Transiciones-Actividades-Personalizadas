@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Transiciones actividades personalizadas</string>
+    <string name="islas_seychelles">Islas Seychelles</string>
+    <string name="seychellesTxt">Las Seychelles, oficialmente la República de las Sey-chelles (en inglés, Republic of Seychelles; en francés,République des Seychelles; en criollo seychelense,Repiblik Sesel) es un grupo de 115 islas ubicadas enel océano Índico, al noreste de Madagascar, con unasuperficie total de 455 km2. Pertenece a la Manco-munidad de Naciones. Su capital es Victoria, la únicaciudad del archipiélago, ubicada en la isla Mahé yhabitada por un tercio de la población. Seychelles eslo que se conoce como un paraíso tropical. Las islasconservan su belleza natural, con hermosas playas yun mar con excelentes condiciones para los amantesdel buceo. Tiene clima tropical con temperaturas que,anualmente, oscilan entre los 25 y 30 ℃, con mesesmuy lluviosos de noviembre a mayo, cuando sonalcanzadas por los vientos monzónicos.</string>
+    <string name="mahe">Mahe</string>
+    <string name="praslin">Praslin</string>
+    <string name="la_digue">La Digue</string>
+    <string name="curieuse_island">Curieuse Island</string>
+</resources>

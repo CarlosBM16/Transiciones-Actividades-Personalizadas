@@ -1,0 +1,101 @@
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SecondActivity"
+    android:id="@+id/main">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="wrap_content"
+            android:layout_height="175dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/islas"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:transitionName="image_transition"/>
+
+        <TextView
+            android:id="@+id/seichellesTxt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="15dp"
+            android:text="@string/seychellesTxt"
+            android:textColor="@color/grey"
+            android:textSize="16sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/imageView" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/seichellesTxt"
+            android:layout_marginStart="15dp"
+            android:layout_marginEnd="25dp">
+            <com.google.android.material.chip.Chip
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/mahe"
+                android:backgroundTint="@color/chip_bg"
+                app:chipStrokeWidth="0dp"
+                android:checkable="true"
+                app:chipCornerRadius="20dp"/>
+            <com.google.android.material.chip.Chip
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/praslin"
+                android:backgroundTint="@color/chip_bg"
+                app:chipStrokeWidth="0dp"
+                android:checkable="true"
+                app:chipCornerRadius="20dp"/>
+            <com.google.android.material.chip.Chip
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/la_digue"
+                android:backgroundTint="@color/chip_bg"
+                app:chipStrokeWidth="0dp"
+                android:checkable="true"
+                app:chipCornerRadius="20dp"/>
+            <com.google.android.material.chip.Chip
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/curieuse_island"
+                android:backgroundTint="@color/chip_bg"
+                app:chipStrokeWidth="0dp"
+                android:checkable="true"
+                app:chipCornerRadius="20dp"/>
+        </com.google.android.material.chip.ChipGroup>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.google.android.material.bottomappbar.BottomAppBar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:backgroundTint="@color/purple"
+        android:layout_gravity="bottom"
+        app:fabAnchorMode="cradle"
+        app:fabAlignmentMode="end"
+        app:fabCradleMargin="5dp"
+        app:fabCradleRoundedCornerRadius="20dp"
+        app:fabCradleVerticalOffset="10dp"/>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/magenta"
+        android:src="@drawable/baseline_check_24"
+        app:fabSize="normal"
+        app:shapeAppearance="@style/Widget.Material3.CircularProgressIndicator.Small"
+        android:layout_marginEnd="40dp"
+        android:layout_marginBottom="37dp"
+        app:layout_anchor="@id/toolbar"
+        app:layout_anchorGravity="end|top"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
